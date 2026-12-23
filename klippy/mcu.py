@@ -811,7 +811,7 @@ class MCU:
         self._init_cmds = []
         self._mcu_freq = 0.0
         # Move command queuing
-        ffi_main, self._ffi_lib = chelper.get_ffi()
+        _ffi_main, self._ffi_lib = chelper.get_ffi()
         self._max_stepper_error = config.getfloat(
             "max_stepper_error", 0.000025, minval=0.0
         )
