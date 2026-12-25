@@ -70,7 +70,7 @@ class MPU9250:
             config, default_addr=MPU9250_ADDR, default_speed=400000
         )
         self.mcu = mcu = self.i2c.get_mcu()
-        self.oid = oid = mcu.create_oid()
+        self.oid = mcu.create_oid()
         self.query_mpu9250_cmd = None
         mcu.register_config_callback(self._build_config)
         # Bulk sample message reading
